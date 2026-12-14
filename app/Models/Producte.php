@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use App\Enums\Plataforma;
+use Illuminate\Database\Eloquent\Model;
 
 class Producte extends Model
 {
@@ -10,6 +11,7 @@ class Producte extends Model
 
     protected $fillable = [
         'id',
+        'sku',
         'nom',
         'plataforma',
         'preu_venda',
@@ -18,8 +20,7 @@ class Producte extends Model
     protected function casts(): array
     {
         return [
-            'plataforma' => Plataforma::class,
-            'preu_venda' => 'decimal:2',
+            'plataforma' => Plataforma::class
         ];
     }
 }
