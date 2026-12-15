@@ -13,3 +13,4 @@ Route::get('/home', [App\Http\Controllers\HomeController::class, 'index'])->name
 
 Route::get('/productes',[ProducteController::class,'index'])->name('productes.index');
 Route::get('/productes/plataforma/{plataforma}', [ProducteController::class, 'perPlataforma'])->name('productes.perPlataforma');
+Route::get('/categories', [\App\Http\Controllers\CategoriaController::class, 'index'])->name('categories.index');

@@ -2,6 +2,8 @@
 
 namespace Database\Seeders;
 
+use App\Models\Categoria;
+use App\Models\Producte;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
@@ -18,8 +20,14 @@ class DatabaseSeeder extends Seeder
         // User::factory(10)->create();
 
         User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
+            'name' => 'oscar-',
+            'email' => 'e.ohernandezm@ies-sabadell.cat',
+            'password' => 'super3',
         ]);
+
+        $this->call(CategoriaSeeder::class);
+        $this->call(ProducteSeeder::class);
+        Categoria::factory(4)->create();
+        Producte::factory(30)->create();
     }
 }
