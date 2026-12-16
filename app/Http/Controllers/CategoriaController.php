@@ -10,9 +10,7 @@ class CategoriaController extends Controller{
 
     public function index()
     {
-        $categories = Categoria::orderBy('nom')->get();
-        $productes = Producte::withCount('categoria')->get();
-
-        return view('productes.index', compact('categories', 'productes'));
+        $categories = Categoria::withCount('productes')->orderBy('nom')->get();
+        return view('categories.index', compact('categories'));
     }
 }

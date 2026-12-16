@@ -14,7 +14,6 @@ class Categoria extends Model
     use HasFactory, Notifiable;
 
     protected $fillable = [
-        'id',
         'nom',
     ];
 

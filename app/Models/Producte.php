@@ -14,7 +14,6 @@ class Producte extends Model
 
     use HasFactory, Notifiable;
     protected $fillable = [
-        'id',
         'sku',
         'nom',
         'plataforma',
@@ -26,7 +25,6 @@ class Producte extends Model
     {
         return [
             'plataforma' => Plataforma::class,
-            'categoria' => Categoria::class,
         ];
     }
 

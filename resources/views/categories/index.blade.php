@@ -12,21 +12,23 @@
     <table class="table table-striped bg-white">
         <thead>
         <tr>
-            <th>Nom</th>
+            <th>Categoria</th>
+            <th>Total Productes</th>
             <th></th>
         </tr>
         </thead>
         <tbody>
-        @forelse ($categorias as $categoria)
+        @forelse ($categories as $categoria)
             <tr>
                 <td>{{ $categoria->nom }}</td>
+                <td>{{ $categoria->productes_count }}</td>
                 <td class="text-end">
                     {{-- <a href="{{ route('elements.show', $element) }}" class="btn btn-sm btn-outline-primary">Veure</a> --}}
                 </td>
             </tr>
         @empty
             <tr>
-                <td colspan="5" class="text-muted">No hi ha cap element.</td>
+                <td colspan="3" class="text-muted">No hi ha cap element.</td>
             </tr>
         @endforelse
         </tbody>
