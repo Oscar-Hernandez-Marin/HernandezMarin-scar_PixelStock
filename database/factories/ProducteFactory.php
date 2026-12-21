@@ -25,7 +25,7 @@ class ProducteFactory extends Factory
     private function generarCodi(Plataforma $plataforma): string
     {
         $prefix = substr($plataforma->value, 0, 3);
-        $numeros = fake()->unique()->numerify('#####');
+        $numeros = fake()->unique()->numerify('####');
 
         return $prefix . '-' . $numeros;
     }

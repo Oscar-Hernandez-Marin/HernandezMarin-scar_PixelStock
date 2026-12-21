@@ -38,7 +38,7 @@
                 <td>{{ number_format($producte->preu_venda,2) }} €</td>
                 <td>{{ $producte->categoria?->nom }}</td>
                 <td class="text-end">
-                    {{-- <a href="{{ route('elements.show', $element) }}" class="btn btn-sm btn-outline-primary">Veure</a> --}}
+                     <a href="{{ route('productes.show', $producte) }}" class="btn btn-sm btn-outline-primary">Veure</a>
                 </td>
             </tr>
         @empty
